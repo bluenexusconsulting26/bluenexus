@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blue Nexus Consulting</title>
+<meta name="description" content="Blue Nexus Consulting advises governments, regulators, utilities and companies in Malaysia on water law and regulation, environmental governance and ESG.">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal professional services: calm, exact, few hues
+   IDEA a river basin plate from a water resources atlas; the basin is the firm's subject
+   PICTURE the firm's own photographs (reservoir, treatment plant) and hero image; drawn basin strip on inner pages
+   COLOUR white ground, navy #1F3864 bands, the logo's water blue and leaf green as accents
+   TYPE Source Serif 4 semibold headings, Source Sans 3 text (Cambria, Calibri fallbacks); one measured scale
+   LAYOUT photo hero with navy text panel; rows, not tiles; one column under 600px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1525);--ink:light-dark(#1d2535,#e4eaf3);--mute:light-dark(#4b5669,#a9b6c9);--head:light-dark(#1F3864,#bcd3f0);--band:light-dark(#1F3864,#13233f);--tint:light-dark(#f2f5f9,#111d31);--line:light-dark(#d8dee8,#26344d);--acc:light-dark(#145fa0,#7ab9ec);--leaf:#8db33a;--serif:"Source Serif 4",Cambria,Georgia,serif;--sans:"Source Sans 3",Calibri,"Segoe UI",Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17.5px/1.68 var(--sans);font-kerning:normal;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:600;color:var(--head);line-height:1.15;letter-spacing:-.015em;text-wrap:balance;margin:0 0 .55em;font-optical-sizing:auto}
+h1{font-size:clamp(34px,4.2vw,48px);line-height:1.08;letter-spacing:-.02em}h2{font-size:clamp(26px,2.6vw,32px)}h3{font-size:19.5px;letter-spacing:-.005em;line-height:1.3}
+p{margin:0 0 1.05em;max-width:66ch;text-wrap:pretty}a{color:var(--acc);text-decoration-thickness:1px;text-underline-offset:.18em}ul,ol{margin:0 0 1.1em;padding-left:1.15em}li{margin:.4em 0;padding-left:.2em;max-width:62ch}li::marker{color:var(--leaf)}b,strong{font-weight:600}
+img{max-width:100%;height:auto}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}.tint{background:var(--tint)}.mute{color:var(--mute)}
+.page[hidden]{display:none}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #5cc8d6;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="riv" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9def0"/><stop offset="1" stop-color="#4aaecb"/></linearGradient>
+<symbol id="land" viewBox="0 0 1200 360" preserveAspectRatio="xMidYMax slice">
+<path d="M0 150 C120 90 220 120 320 80 C420 40 520 100 620 70 C720 40 820 20 900 50 C960 70 1000 30 1060 40 C1120 50 1160 80 1200 70 L1200 360 L0 360Z" fill="#35588c" stroke="#567aae" stroke-width="2"/>
+<path d="M0 210 C100 170 200 190 290 150 C380 115 470 160 560 140 C640 122 700 150 760 130 C840 100 900 120 980 95 C1060 75 1130 110 1200 100 L1200 360 L0 360Z" fill="#284774" stroke="#4568a0" stroke-width="2"/>
+<path d="M760 130 C840 100 900 120 980 95 C960 140 900 170 820 180 C790 160 775 145 760 130Z" fill="#1f3a63" opacity=".75"/>
+<path d="M290 150 C380 115 470 160 560 140 C520 175 440 190 360 192 C330 180 305 165 290 150Z" fill="#1f3a63" opacity=".6"/>
+<path d="M0 260 C200 230 420 235 600 215 C780 195 960 180 1200 170 L1200 360 L0 360Z" fill="#1c355d"/>
+<path d="M985 100 C960 130 990 150 940 175 C880 205 800 205 740 230 C660 262 540 270 400 300 C280 325 140 335 0 338 L0 360 L560 360 C650 320 720 290 790 265 C870 236 945 215 975 180 C1005 145 985 125 1000 100Z" fill="url(#riv)"/>
+<path d="M260 248 C340 262 430 270 520 278" stroke="#86cde4" stroke-width="5" fill="none" stroke-linecap="round"/>
+<g id="glints" stroke="#ffffff" stroke-linecap="round"></g>
+<path d="M0 300 C80 285 160 300 230 330 C260 345 270 355 280 360 L0 360Z" fill="#122746" stroke="#26446f" stroke-width="2"/>
+<path d="M1200 250 C1100 260 1000 290 920 330 C890 345 870 355 860 360 L1200 360Z" fill="#122746" stroke="#26446f" stroke-width="2"/>
+<g id="trees" fill="#0d1d38"></g>
+</symbol>
+</defs>
+</svg>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:#fff;color:#1d2535;border-bottom:1px solid #d8dee8}
+.bar{box-sizing:content-box;max-width:1180px;margin:0 auto;padding:8px max(5vw,16px);display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;margin-right:auto;min-height:44px}
+.brand img{height:46px;width:auto;display:block}
+#nav{display:flex;flex-wrap:wrap;gap:2px}
+#nav a{color:#1d2535;text-decoration:none;padding:10px 12px;border-radius:4px;font-size:15.5px;font-weight:600;letter-spacing:.005em}
+#nav a:hover{background:#f2f5f9}
+#nav a[aria-current=page]{color:#1F3864;box-shadow:inset 0 -3px 0 var(--leaf)}
+#nav a.cta{background:#1F3864;color:#fff;margin-left:6px}
+.menu{display:none}
+@media(max-width:860px){.brand img{height:38px}.menu{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid #c9d1dd;border-radius:4px;background:transparent;color:#1d2535;font:inherit}#nav{display:none;width:100%;flex-direction:column;padding-bottom:8px}#nav.open{display:flex}#nav a{padding:12px}#nav a.cta{margin:6px 0 0}}
+</style>
+<header class="top">
+<div class="bar">
+<a class="brand" href="#home"><img src="img/logo.png" alt="Blue Nexus Consulting" width="640" height="208"></a>
+<button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main">
+<a href="#home">Home</a><a href="#about">About</a><a href="#consultation">Consultation</a><a href="#training">Training</a><a href="#journal">Journal</a><a href="#insights">Insights</a><a href="#contact" class="cta">Contact us</a>
+</nav>
+</div>
+</header>
+
+<main>
+<style>
+.hero{position:relative;background:#132a4d url(img/hero.webp) 62% center/cover no-repeat;color:#fff;padding:clamp(56px,9vw,128px) max(5vw,16px);overflow:hidden;min-height:min(78svh,680px);display:grid;align-items:center}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,31,60,.94) 0%,rgba(14,31,60,.86) 38%,rgba(14,31,60,.35) 66%,rgba(14,31,60,0) 85%)}
+.hero-in{max-width:1180px;width:100%;margin:0 auto;position:relative;z-index:1}
+.hero h1{color:#fff;max-width:19ch;font-size:clamp(36px,4.6vw,56px);line-height:1.05;letter-spacing:-.022em}
+.hero .lead{color:#e2eaf5;font-size:19.5px;line-height:1.6;max-width:50ch}
+@media(max-width:860px){.hero::before{background:rgba(14,31,60,.82)}}
+.pics{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px)}
+.pics figure{margin:0}
+.pics img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:4px;display:block;margin-bottom:16px}
+.pics h3{margin-bottom:.3em}
+@media(max-width:700px){.pics{grid-template-columns:1fr}}
+.land{position:absolute;left:0;right:0;bottom:0;width:100%;height:clamp(180px,25vw,320px);display:block}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:4px;font-weight:600;text-decoration:none;font-size:15.5px;letter-spacing:.01em;border:0;cursor:pointer;font-family:inherit}
+.btn.pri{background:#fff;color:#1F3864}.btn.sec{border:1.5px solid #9fb9dc;color:#fff}.btn.dark{background:#1F3864;color:#fff}
+.ph{position:relative;background:linear-gradient(#142849,#1F3864 70%,#2a4b7c);color:#fff;padding:clamp(36px,5vw,64px) max(5vw,16px) 124px;overflow:hidden}
+.ph h1{color:#fff;max-width:24ch}.ph p{color:#dce7f5;font-size:19.5px;line-height:1.55;max-width:58ch;margin:0}
+.ph .land{height:112px}
+.row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr) auto;gap:24px;padding:22px 0;align-items:baseline}
+.row+.row{border-top:1px solid var(--line)}
+.row h3{margin:0}.row p{margin:0;color:var(--mute)}
+.more{white-space:nowrap;font-weight:600;font-size:15.5px;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+.navy{background:var(--band);color:#e6edf7}.navy h2,.navy h3{color:#fff}.navy a{color:#a6e6ee}
+.post{display:block;padding:16px 0;text-decoration:none}.post+.post{border-top:1px solid var(--line)}
+.post b{display:block;font:600 20px/1.3 var(--serif);color:var(--head);margin-bottom:4px}.post span{color:var(--mute);font-size:15px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:20px 40px;margin:0}
+.facts dt{font-size:14.5px;color:var(--mute)}.facts dd{margin:3px 0 0;font-weight:600}
+.navy .facts dt{color:#b9c8dd}
+@media(max-width:760px){.two{grid-template-columns:1fr}.row{grid-template-columns:1fr;gap:6px}}
+</style>
+
+<section class="page" data-page="home" data-title="Blue Nexus Consulting">
+<div class="hero">
+<div class="hero-in">
+<h1>Law, governance and ESG advisory for Malaysia’s water and environmental sectors</h1>
+<p class="lead">Blue Nexus Consulting advises governments, regulators, utilities and companies on water regulation, environmental law and sustainability disclosure. Our work is research-led and grounded in the legal framework each client actually operates under.</p>
+<div class="btns"><a class="btn pri" href="#contact">Discuss a project</a><a class="btn sec" href="#consultation">Our services</a></div>
+</div>
+</div>
+
+<div class="band"><div class="wrap">
+<h2>Services</h2>
+<div class="row"><h3>ESG &amp; Sustainability Advisory</h3><p>ESG strategy, materiality assessment, sustainability reporting against GRI, IFRS S1 and S2 and Bursa Malaysia requirements, and board governance.</p><a class="more" href="#esg">Read more</a></div>
+<div class="row"><h3>Water Governance &amp; Regulatory Advisory</h3><p>Water law, regulatory analysis, institutional governance and policy development for water resources and water services.</p><a class="more" href="#water">Read more</a></div>
+<div class="row"><h3>Training &amp; Capacity Development</h3><p>Short courses, workshops and in-house programmes on ESG reporting, water law and regulation, and environmental law and policy, tailored to an organisation’s regulatory setting.</p><a class="more" href="#training">Read more</a></div>
+<div class="row"><h3>Research &amp; Policy Analysis</h3><p>Technical reports, policy studies, impact assessments, comparative regulatory studies and literature reviews.</p><a class="more" href="#consultation">Read more</a></div>
+<div class="row"><h3>Publications &amp; Knowledge Products</h3><p>Books, training modules, academic materials and reports, and the Blue Nexus Journal of Sustainability &amp; Environmental Governance (BNJSEG).</p><a class="more" href="#journal">Read more</a></div>
+</div></div>
+
+<div class="band tint"><div class="wrap">
+<h2>From catchment to tap</h2>
+<p>Malaysian water law divides along the path water takes. We advise on both sides and on the institutions that connect them.</p>
+<div class="pics">
+<figure><img src="img/reservoir.webp" alt="A reservoir with an intake tower, surrounded by forested hills" width="1200" height="902" loading="lazy">
+<h3>Water resources</h3><p>Rivers, catchments, reservoirs and groundwater, governed largely by state law: allocation, abstraction, river basin management and inter-state arrangements.</p></figure>
+<figure><img src="img/treatment-plant.webp" alt="A water treatment plant with a circular clarifier in the foreground" width="1200" height="902" loading="lazy">
+<h3>Water services</h3><p>Treatment, supply and sewerage, regulated under the Water Services Industry Act 2006 and overseen by the national regulator, SPAN: licensing, performance and tariff questions.</p></figure>
+</div>
+</div></div>
+
+<div class="band"><div class="wrap">
+<h2>Areas of expertise</h2>
+<p>Our advice draws on doctoral-level research in water law and governance and on experience of federal and state government.</p>
+<div class="two">
+<ul>
+<li>Water resources law and allocation</li>
+<li>Water services regulation and licensing</li>
+<li>River basin and inter-state water governance</li>
+<li>Environmental law and impact assessment</li>
+</ul>
+<ul>
+<li>Disaster risk reduction law and institutions</li>
+<li>Climate change law and adaptation</li>
+<li>ESG disclosure and board governance</li>
+<li>Public sector institutional reform</li>
+</ul>
+</div>
+<a class="more" href="#about">About the firm</a>
+</div></div>
+
+<div class="band tint"><div class="wrap two">
+<div>
+<h2>Blue Nexus Insights</h2>
+<a class="post" href="https://insights.bluenexusconsulting.com/"><b>The Next Water Crisis Will Be Regulatory, Not Hydrological</b><span>Article, 2 July 2026</span></a>
+<a class="post" href="https://insights.bluenexusconsulting.com/"><b>ESG Did Not Collapse in 2026. It Changed Address</b><span>Article, 29 June 2026</span></a>
+<a class="more" href="#insights">All insights</a>
+</div>
+<div>
+<h2>BNJSEG call for papers</h2>
+<p>The Blue Nexus Journal of Sustainability &amp; Environmental Governance is preparing Volume 1, Issue 1. It is a biannual, open-access journal with double-blind peer review, and the publication charge is waived for the inaugural issues.</p>
+<a class="btn dark" href="#journal">Submission details</a>
+</div>
+</div></div>
+
+<div class="band navy"><div class="wrap">
+<h2>Discuss a project</h2>
+<p>Tell us about the question, the organisation and the timeline. We reply within two working days.</p>
+<dl class="facts">
+<div><dt>Email</dt><dd><a href="mailto:info@bluenexusconsulting.com">info@bluenexusconsulting.com</a></dd></div>
+<div><dt>Telephone</dt><dd><a href="tel:+601128185567">+60 11-2818 5567</a></dd></div>
+<div><dt>Office hours</dt><dd>Monday to Friday, 9.00 am – 5.00 pm (GMT+8)</dd></div>
+<div><dt>Based in</dt><dd>Sungai Petani, Kedah</dd></div>
+</dl>
+</div></div>
+</section>
+
+<style>
+.quote{font:italic 400 clamp(22px,2.3vw,27px)/1.4 var(--serif);color:var(--head);margin:0 0 1em;max-width:30ch}
+.vals{display:flex;flex-wrap:wrap;gap:10px 28px;list-style:none;padding:0;margin:0}
+.vals li{font:600 19px var(--serif);color:var(--head);padding:0}.vals li::marker{content:none}
+</style>
+<section class="page" data-page="about" data-title="About" hidden>
+<div class="ph"><div class="wrap"><h1>About Blue Nexus Consulting</h1><p>A governance, regulatory and sustainability advisory firm for the water and environmental sectors in Malaysia and the wider ASEAN region.</p></div><svg class="land" aria-hidden="true"><use href="#land"/></svg></div>
+<div class="band"><div class="wrap two">
+<div>
+<h2>The firm</h2>
+<p>Blue Nexus Consulting was registered with the Companies Commission of Malaysia (SSM) on 19 June 2026 and is based in Sungai Petani, Kedah. It works in three lines of business: advisory and consultancy; executive training and professional development; and research, publishing and knowledge services.</p>
+<p>The firm brings law, regulation, policy and ESG into one research-led practice, so that clients receive advice grounded in the legal framework they actually operate under.</p>
+</div>
+<dl class="facts" style="align-content:start">
+<div><dt>Registration No.</dt><dd>202603160104 (003861792-X)</dd></div>
+<div><dt>Registered</dt><dd>19 June 2026</dd></div>
+<div><dt>Location</dt><dd>Sungai Petani, Kedah</dd></div>
+<div><dt>Coverage</dt><dd>Malaysia and ASEAN</dd></div>
+</dl>
+</div></div>
+<div class="band tint"><div class="wrap two">
+<div><h2>Vision</h2><p class="quote">To become a leading ASEAN centre for water governance, environmental sustainability and ESG advisory.</p></div>
+<div><h2>Mission</h2><p class="quote">To provide evidence-based consultancy, executive training and policy-oriented sustainability solutions for public and private sector institutions.</p></div>
+</div></div>
+<div class="band"><div class="wrap">
+<h2>Core values</h2>
+<ul class="vals"><li>Integrity</li><li>Sustainability</li><li>Professional excellence</li><li>Knowledge leadership</li><li>Innovation</li><li>Accountability</li></ul>
+</div></div>
+<div class="band tint"><div class="wrap">
+<h2>How we work</h2>
+<div class="two">
+<div><h3>Research-led</h3><p>Every engagement starts from the legal, regulatory and policy framework the client operates under, read from primary sources.</p>
+<h3>Independent</h3><p>Our advice is not tied to any technology supplier, reporting software or certification product.</p></div>
+<div><h3>Practical</h3><p>Deliverables are written for decision-makers: clear findings, prioritised recommendations and draft text where it is needed.</p>
+<h3>Capacity-building</h3><p>Where useful, engagements end with training so that the client’s own staff can carry the work forward.</p></div>
+</div>
+</div></div>
+</section>
+
+<section class="page" data-page="consultation" data-title="Consultation" hidden>
+<div class="ph"><div class="wrap"><h1>Consultation and advisory</h1><p>Independent advice on ESG, water governance and environmental regulation, built on legal and policy research.</p></div><svg class="land" aria-hidden="true"><use href="#land"/></svg></div>
+<div class="band"><div class="wrap">
+<div class="row"><h3>ESG &amp; Sustainability Advisory</h3><ul><li>ESG strategy and materiality</li><li>Sustainability reporting (GRI, ISSB, Bursa Malaysia)</li><li>Governance and board advisory</li><li>Compliance and disclosure readiness</li></ul><a class="more" href="#esg">Read more</a></div>
+<div class="row"><h3>Water Governance &amp; Regulatory Advisory</h3><ul><li>Water law and regulatory review</li><li>Institutional governance</li><li>Water services licensing</li><li>Policy development</li></ul><a class="more" href="#water">Read more</a></div>
+<div class="row"><h3>Research &amp; Policy Analysis</h3><ul><li>Technical reports and policy studies</li><li>Impact assessments</li><li>Comparative regulatory studies</li><li>Expert witness support</li></ul><a class="more" href="#contact">Enquire</a></div>
+</div></div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;margin:0}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#1F3864;color:#fff;font:600 18px var(--serif);margin-bottom:14px}
+.steps b{display:block;font:600 19.5px var(--serif);color:var(--head);margin-bottom:6px}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="page" data-page="esg" data-title="ESG & Sustainability" hidden>
+<div class="ph"><div class="wrap"><h1>ESG &amp; Sustainability Advisory</h1><p>Support with ESG strategy, sustainability disclosure and the governance behind them.</p></div><svg class="land" aria-hidden="true"><use href="#land"/></svg></div>
+<style>
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.pillars figure{margin:0}
+.pillars img{width:100%;max-width:200px;height:auto;aspect-ratio:1;object-fit:cover;border-radius:4px;display:block;margin-bottom:14px}
+.pillars p{margin:0;color:var(--mute)}
+@media(max-width:700px){.pillars{grid-template-columns:1fr}.pillars figure{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:start}.pillars img{margin:0}}
+</style>
+<div class="band"><div class="wrap">
+<h2>The three pillars</h2>
+<div class="pillars">
+<figure><img src="img/esg-e.webp" alt="Environment" width="480" height="480" loading="lazy"><p>Climate change and emissions, energy efficiency, water, biodiversity, pollution, waste and natural resource use.</p></figure>
+<figure><img src="img/esg-s.webp" alt="Social" width="480" height="480" loading="lazy"><p>Labour practices, health and safety, diversity and inclusion, human rights, community engagement, consumer protection and supply chains.</p></figure>
+<figure><img src="img/esg-g.webp" alt="Governance" width="480" height="480" loading="lazy"><p>Board oversight, ethical leadership, compliance, anti-corruption, transparency, risk management and stakeholder engagement.</p></figure>
+</div>
+</div></div>
+<div class="band tint"><div class="wrap two">
+<div><h2>Who it is for</h2><ul>
+<li>Listed issuers preparing or improving sustainability statements</li>
+<li>SMEs asked for ESG data by customers, lenders or listed buyers</li>
+<li>Government-linked companies and utilities</li>
+<li>Universities and public agencies building sustainability governance</li></ul></div>
+<div><h2>What we deliver</h2><ul>
+<li>ESG gap assessment against current reporting requirements</li>
+<li>Materiality assessment with stakeholder input</li>
+<li>Drafting and review of sustainability statements</li>
+<li>Board and management briefings on ESG oversight</li>
+<li>Governance frameworks, policies and disclosure readiness</li></ul></div>
+</div></div>
+<div class="band"><div class="wrap">
+<h2>How an engagement runs</h2>
+<ol class="steps">
+<li><b>Scoping</b>Agree the questions, scope, deliverables and timeline.</li>
+<li><b>Diagnostic</b>Review documents, data and current practice against the relevant framework.</li>
+<li><b>Advice</b>Written findings with prioritised recommendations, and drafting where needed.</li>
+<li><b>Handover</b>A briefing for management or the board, with training if required.</li>
+</ol>
+</div></div>
+<div class="band tint"><div class="wrap two">
+<div><h2>Frameworks we work with</h2><ul>
+<li>GRI Standards</li>
+<li>IFRS S1 and IFRS S2, issued by the International Sustainability Standards Board (ISSB)</li>
+<li>Bursa Malaysia sustainability reporting requirements</li>
+<li>National Sustainability Reporting Framework (NSRF)</li></ul></div>
+<div><h2>Discuss your ESG reporting or governance needs</h2><p>Send a short note on your organisation, reporting status and deadline.</p><a class="btn dark" href="#contact">Contact us</a></div>
+</div></div>
+</section>
+
+<section class="page" data-page="water" data-title="Water Governance & Regulatory" hidden>
+<div class="ph"><div class="wrap"><h1>Water Governance &amp; Regulatory Advisory</h1><p>Advice on the law, institutions and regulation that govern water resources and water services in Malaysia.</p></div><svg class="land" aria-hidden="true"><use href="#land"/></svg></div>
+<div class="band"><div class="wrap two">
+<div><h2>What we advise on</h2><ul>
+<li><b>Water law:</b> interpretation and review of federal and state water legislation, licences and regulatory instruments</li>
+<li><b>Regulatory frameworks:</b> how regulators, operators and asset owners share responsibility, and where gaps or overlaps arise</li>
+<li><b>Institutional governance:</b> river basin management, inter-state water arrangements and stakeholder participation</li>
+<li><b>Policy development:</b> drafting and testing water policies, guidelines and legislative proposals</li></ul></div>
+<div><h2>The framework we work with</h2><p>Water in Malaysia is governed at both federal and state levels. Our work draws on, among others:</p><ul>
+<li>The Federal Constitution, under which water supply and services have been on the Concurrent List since the 2005 amendment, while water resources remain largely state matters</li>
+<li>Water Services Industry Act 2006 (Act 655)</li>
+<li>Suruhanjaya Perkhidmatan Air Negara Act 2006 (Act 654)</li>
+<li>National Water Resources Policy (2012)</li>
+<li>State water resources enactments and river basin legislation</li></ul></div>
+</div></div>
+<div class="band" style="padding-top:0"><div class="wrap pics">
+<img src="img/reservoir.webp" alt="A reservoir with an intake tower, surrounded by forested hills" width="1200" height="902" loading="lazy">
+<img src="img/treatment-plant.webp" alt="A water treatment plant with a circular clarifier in the foreground" width="1200" height="902" loading="lazy">
+</div></div>
+<div class="band tint"><div class="wrap two">
+<div><h2>Governance, not only management</h2><p>Water management concerns how water is allocated, treated and delivered. Water governance concerns who decides, under what rules, and how decision-makers are held to account. We use the OECD Principles on Water Governance (2015), with their three dimensions of effectiveness, efficiency, and trust and engagement, as a reference point when reviewing institutional arrangements.</p></div>
+<div><h2>Who we work with</h2><p>Federal and state agencies, regulators, water operators, local authorities, development agencies, corporations and research institutions.</p><a class="btn dark" href="#contact">Discuss a water policy or regulatory question</a></div>
+</div></div>
+</section>
+
+<section class="page" data-page="training" data-title="Training" hidden>
+<div class="ph"><div class="wrap"><h1>Training</h1><p>Professional programmes in ESG, water law and environmental policy, designed around each organisation’s needs.</p></div><svg class="land" aria-hidden="true"><use href="#land"/></svg></div>
+<div class="band"><div class="wrap">
+<div class="row"><h3>ESG &amp; Sustainability</h3><ul><li>Materiality assessment workshops</li><li>Sustainability reporting and disclosure (GRI, ISSB)</li><li>Board-level governance seminars</li></ul><a class="more" href="#contact">Request a proposal</a></div>
+<div class="row"><h3>Water Law</h3><ul><li>Water resources law and allocation</li><li>Water services regulation and licensing</li><li>Institutional governance and regulatory compliance</li></ul><a class="more" href="#contact">Request a proposal</a></div>
+<div class="row"><h3>Environmental Law &amp; Policy</h3><ul><li>Environmental impact assessment and compliance</li><li>Climate change law and adaptation</li><li>Biodiversity conservation and natural resource law</li></ul><a class="more" href="#contact">Request a proposal</a></div>
+</div></div>
+<div class="band tint"><div class="wrap two">
+<div><h2>Request a training proposal</h2><p>Tell us the audience, the number of participants, your preferred dates and whether you want an in-person or online session. We will reply with a programme outline, duration and fee.</p><a class="btn dark" href="#contact">Contact us</a></div>
+<div><h2>YoungPro@BlueNexus</h2><p>A six-month programme of practical work for university students and fresh graduates in law, governance, sustainability and public policy.</p><a class="more" href="#youngpro">About the programme</a></div>
+</div></div>
+</section>
+
+<style>
+.form{display:grid;gap:16px;max-width:640px}
+.form label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.form input,.form select,.form textarea{font:inherit;font-size:16px;font-weight:400;padding:10px 12px;border:1px solid #93a1b6;border-radius:4px;background:var(--bg);color:var(--ink);min-height:46px;width:100%}
+.form textarea{min-height:140px;resize:vertical}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.status{margin-top:6px}.status[hidden]{display:none}
+.status pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--tint);padding:12px;border-radius:4px;font:15px/1.5 var(--sans);margin:8px 0}
+@media(max-width:600px){.pair{grid-template-columns:1fr}}
+</style>
+<section class="page" data-page="youngpro" data-title="YoungPro@BlueNexus" hidden>
+<div class="ph"><div class="wrap"><h1>YoungPro@BlueNexus</h1><p>The Blue Nexus Young Professional Programme: six months of practical work in law, governance, sustainability and public policy for university students and fresh graduates.</p></div><svg class="land" aria-hidden="true"><use href="#land"/></svg></div>
+<div class="band" style="padding-bottom:0"><div class="wrap">
+<img src="img/youngpro.webp" alt="Blue Nexus Young Professional Program (YoungPro@BlueNexus), a talent development initiative in law, governance, sustainability and public policy" width="1280" height="720" style="width:100%;height:auto;display:block;border-radius:4px">
+</div></div>
+<div class="band"><div class="wrap two">
+<div><h2>What participants gain</h2><ul>
+<li>Practical exposure to consultancy, legal research, policy analysis and ESG work</li>
+<li>Project experience under the mentorship of experienced professionals</li>
+<li>A certificate of completion</li>
+<li>Professional references for outstanding participants</li></ul></div>
+<div><h2>Programme features</h2><ul>
+<li>Six months, voluntary</li>
+<li>Flexible, project-based participation</li>
+<li>Designed to strengthen employability in the sustainability and governance sectors</li></ul></div>
+</div></div>
+<div class="band tint"><div class="wrap">
+<h2>First intake</h2>
+<p>Dates for the first intake will be published on this page. Register your interest and we will contact you when applications open.</p>
+<form class="form" id="ypForm" data-subject="YoungPro@BlueNexus: registration of interest">
+<div class="pair"><label for="yp-name">Full name<input id="yp-name" name="Name" required autocomplete="name"></label>
+<label for="yp-email">Email<input id="yp-email" name="Email" type="email" required autocomplete="email"></label></div>
+<div class="pair"><label for="yp-uni">University and programme<input id="yp-uni" name="University and programme" required></label>
+<label for="yp-status">Status<select id="yp-status" name="Status"><option>Undergraduate student</option><option>Postgraduate student</option><option>Fresh graduate</option></select></label></div>
+<label for="yp-area">Area of interest<select id="yp-area" name="Area of interest"><option>Law and regulation</option><option>Governance and public policy</option><option>ESG and sustainability</option><option>Water and environment</option></select></label>
+<div><button class="btn dark" type="submit">Register interest</button></div>
+<div class="status" hidden></div>
+</form>
+</div></div>
+</section>
+
+<style>
+.cols{columns:3 15em;column-gap:40px;padding-left:1.2em}
+.cols li{break-inside:avoid}
+</style>
+<section class="page" data-page="journal" data-title="BNJSEG" hidden>
+<div class="ph"><div class="wrap"><h1>Blue Nexus Journal of Sustainability &amp; Environmental Governance</h1><p>BNJSEG: a peer-reviewed, open-access journal for research, policy analysis and professional perspectives on sustainable development and environmental governance.</p></div><svg class="land" aria-hidden="true"><use href="#land"/></svg></div>
+<div class="band"><div class="wrap two">
+<div><h2>About the journal</h2><p>BNJSEG welcomes work from researchers, policymakers, consultants and postgraduate students. The inaugural issue, Volume 1, Issue 1, is in preparation and submissions are open.</p>
+<dl class="facts">
+<div><dt>Frequency</dt><dd>Biannual (two issues a year)</dd></div>
+<div><dt>Access</dt><dd>Open access</dd></div>
+<div><dt>Language</dt><dd>English</dd></div>
+<div><dt>Peer review</dt><dd>Double-blind, at least two reviewers</dd></div>
+<div><dt>Article processing charge</dt><dd>Waived for the inaugural issues</dd></div>
+<div><dt>Publisher</dt><dd>Blue Nexus Consulting</dd></div>
+</dl></div>
+<div><h2>Article types</h2><ul>
+<li>Original research articles</li><li>Review articles</li><li>Policy papers</li><li>Case studies</li><li>Technical notes</li><li>Short communications</li><li>Book reviews</li><li>Commentary and perspectives</li></ul></div>
+</div></div>
+<div class="band tint"><div class="wrap">
+<h2>Aims and scope</h2>
+<ul class="cols">
+<li>Sustainability and sustainable development</li><li>Environmental, social and governance (ESG)</li><li>Environmental governance</li><li>Environmental law and policy</li><li>Water resources management</li><li>Water governance and regulation</li><li>Water supply and sanitation</li><li>Climate change mitigation and adaptation</li><li>Natural resources management</li><li>Circular economy</li><li>Renewable energy and energy transition</li><li>Corporate sustainability</li><li>Disaster risk reduction and climate resilience</li><li>Sustainable cities and urban development</li><li>Environmental planning and resource management</li>
+</ul>
+</div></div>
+<div class="band"><div class="wrap">
+<h2>Editorial and peer review process</h2>
+<ol class="steps">
+<li><b>Screening</b>The editor checks scope, originality and compliance with the author guidelines.</li>
+<li><b>Review</b>Double-blind review by at least two experts in the field.</li>
+<li><b>Revision</b>Authors respond to reviewers’ comments and revise the manuscript.</li>
+<li><b>Publication</b>Accepted articles are copyedited and published open access.</li>
+</ol>
+</div></div>
+<div class="band navy"><div class="wrap two">
+<div><h2>Submit a manuscript</h2><p>Send your manuscript as a Word file to <a href="mailto:info@bluenexusconsulting.com">info@bluenexusconsulting.com</a>, with the subject line “BNJSEG submission”. Authors must confirm that the work is original, not under review elsewhere, and that all sources are properly acknowledged.</p></div>
+<div><h2>Editorial board</h2><p>The editorial board will be listed here before Volume 1, Issue 1 is published.</p></div>
+</div></div>
+</section>
+
+<section class="page" data-page="insights" data-title="Insights" hidden>
+<div class="ph"><div class="wrap"><h1>Insights</h1><p>Analysis of ESG, water governance, environmental law and regulatory reform, published on Blue Nexus Insights.</p></div><svg class="land" aria-hidden="true"><use href="#land"/></svg></div>
+<div class="band"><div class="wrap two">
+<div><h2>Latest articles</h2>
+<a class="post" href="https://insights.bluenexusconsulting.com/"><b>The Next Water Crisis Will Be Regulatory, Not Hydrological</b><span>Article, 2 July 2026</span></a>
+<a class="post" href="https://insights.bluenexusconsulting.com/"><b>ESG Did Not Collapse in 2026. It Changed Address</b><span>Article, 29 June 2026</span></a>
+<a class="btn dark" href="https://insights.bluenexusconsulting.com/" style="margin-top:14px">Visit Blue Nexus Insights</a></div>
+<div><h2>Write for Blue Nexus Insights</h2><p>We publish short, evidence-based articles and policy commentary from practitioners, researchers and postgraduate students. Send a proposal of up to 200 words to <a href="mailto:info@bluenexusconsulting.com">info@bluenexusconsulting.com</a>.</p></div>
+</div></div>
+</section>
+
+<section class="page" data-page="contact" data-title="Contact us" hidden>
+<div class="ph"><div class="wrap"><h1>Contact us</h1><p>Enquiries on consultancy, training, research collaboration, publications and the journal.</p></div><svg class="land" aria-hidden="true"><use href="#land"/></svg></div>
+<div class="band"><div class="wrap two">
+<div>
+<h2>General enquiries</h2>
+<dl class="facts" style="grid-template-columns:1fr">
+<div><dt>Email</dt><dd><a href="mailto:info@bluenexusconsulting.com">info@bluenexusconsulting.com</a></dd></div>
+<div><dt>Telephone</dt><dd><a href="tel:+601128185567">+60 11-2818 5567</a></dd></div>
+<div><dt>Office hours</dt><dd>Monday to Friday, 9.00 am – 5.00 pm, Malaysia time (GMT+8). Closed on weekends and public holidays.</dd></div>
+<div><dt>Based in</dt><dd>Sungai Petani, Kedah, Malaysia</dd></div>
+</dl>
+<h3 style="margin-top:28px">We welcome enquiries on</h3>
+<ul>
+<li>ESG and sustainability advisory</li><li>Water resources regulation and governance</li><li>Environmental law and policy</li><li>Professional training and capacity development</li><li>Research and policy analysis</li><li>Publications and knowledge services</li><li>The BNJSEG journal</li><li>Speaking engagements and expert consultation</li></ul>
+</div>
+<div>
+<h2>Send us a message</h2>
+<form class="form" id="ctForm" data-subject="Website enquiry">
+<div class="pair"><label for="ct-name">Name<input id="ct-name" name="Name" required autocomplete="name"></label>
+<label for="ct-org">Organisation<input id="ct-org" name="Organisation" autocomplete="organization"></label></div>
+<label for="ct-email">Email<input id="ct-email" name="Email" type="email" required autocomplete="email"></label>
+<label for="ct-area">Area of enquiry<select id="ct-area" name="Area of enquiry"><option>ESG and sustainability advisory</option><option>Water governance and regulation</option><option>Environmental law and policy</option><option>Training</option><option>Research and policy analysis</option><option>Publications</option><option>BNJSEG journal</option><option>Speaking or expert consultation</option><option>Other</option></select></label>
+<label for="ct-msg">Message<textarea id="ct-msg" name="Message" required></textarea></label>
+<div><button class="btn dark" type="submit">Send message</button></div>
+<div class="status" hidden></div>
+</form>
+</div>
+</div></div>
+</section>
+</main>
+
+<style>
+.foot{background:#0f1c33;color:#c9d5e6;font-size:15px}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:32px}
+.foot b{display:block;color:#fff;font:600 18px var(--serif);margin-bottom:8px}
+.foot a{color:#c9d5e6}.foot p{margin:0 0 .4em}
+.foot nav{display:grid;gap:4px}
+@media(max-width:760px){.foot .wrap{grid-template-columns:1fr}}
+</style>
+<footer class="band foot">
+<div class="wrap">
+<div><b>Blue Nexus Consulting</b><p>Registration No. 202603160104 (003861792-X)</p><p>Sungai Petani, Kedah, Malaysia</p><p>© 2026 Blue Nexus Consulting. All rights reserved.</p></div>
+<div><b>Contact</b><p><a href="mailto:info@bluenexusconsulting.com">info@bluenexusconsulting.com</a></p><p><a href="tel:+601128185567">+60 11-2818 5567</a></p><p>Monday to Friday, 9.00 am – 5.00 pm</p></div>
+<nav aria-label="Footer"><b>Pages</b><a href="#about">About</a><a href="#consultation">Consultation</a><a href="#training">Training</a><a href="#journal">BNJSEG journal</a><a href="https://insights.bluenexusconsulting.com/">Blue Nexus Insights</a></nav>
+</div>
+</footer>
+
+<style>
+@keyframes glint{0%,100%{opacity:.15}50%{opacity:.85}}
+#glints line{animation:glint 4.5s ease-in-out infinite}
+</style>
+<script>
+{
+  const NS='http://www.w3.org/2000/svg';
+  let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+  const g=document.getElementById('glints');
+  const pts=[[975,150],[905,200],[820,228],[730,252],[630,276],[520,292],[410,308],[300,322],[190,334],[90,342]];
+  pts.forEach(([x,y],i)=>{for(let k=0;k<2;k++){const l=document.createElementNS(NS,'line');const dx=(rnd()-.5)*40,dy=(rnd()-.2)*10,w=10+rnd()*18;l.setAttribute('x1',x+dx);l.setAttribute('y1',y+dy);l.setAttribute('x2',x+dx+w);l.setAttribute('y2',y+dy-1);l.setAttribute('stroke-width',1.6+rnd()*1.4);l.style.animationDelay=(-rnd()*4.5).toFixed(2)+'s';g.appendChild(l)}});
+  const t=document.getElementById('trees');
+  for(let i=0;i<14;i++){const x=950+i*17+rnd()*8;const base=360-(x-860)*0.3-4;if(base>352)continue;const h=16+rnd()*16;const p=document.createElementNS(NS,'path');p.setAttribute('d',`M${x-6} ${base} L${x} ${base-h} L${x+6} ${base}Z`);t.appendChild(p)}
+  for(let i=0;i<6;i++){const x=40+i*28+rnd()*10;const base=300+(x/230)*8+4;const h=14+rnd()*12;const p=document.createElementNS(NS,'path');p.setAttribute('d',`M${x-5} ${base} L${x} ${base-h} L${x+5} ${base}Z`);t.appendChild(p)}
+
+  const pages=[...document.querySelectorAll('.page')];
+  const links=[...document.querySelectorAll('#nav a')];
+  const parent={esg:'consultation',water:'consultation',youngpro:'training'};
+  const nav=document.getElementById('nav');const btn=document.getElementById('menuBtn');
+  const show=()=>{
+    let h=location.hash.slice(1)||'home';
+    if(!pages.some(p=>p.dataset.page===h))h='home';
+    let cur;pages.forEach(p=>{const on=p.dataset.page===h;p.hidden=!on;if(on)cur=p});
+    const top=parent[h]||h;
+    links.forEach(a=>{if(a.getAttribute('href')==='#'+top)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+    document.title=h==='home'?'Blue Nexus Consulting':cur.dataset.title+' | Blue Nexus Consulting';
+    nav.classList.remove('open');btn.setAttribute('aria-expanded','false');
+    window.scrollTo(0,0);
+  };
+  window.addEventListener('hashchange',show);show();
+  btn.addEventListener('click',()=>{const o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(o))});
+
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  document.querySelectorAll('form.form').forEach(f=>{
+    f.addEventListener('submit',e=>{
+      e.preventDefault();
+      const lines=[...f.querySelectorAll('input,select,textarea')].map(el=>el.name+': '+el.value.trim());
+      let subject=f.dataset.subject;const area=f.querySelector('#ct-area');if(area)subject+=': '+area.value;
+      const body=lines.join('\n');
+      const url='mailto:info@bluenexusconsulting.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+      const st=f.querySelector('.status');
+      st.hidden=false;
+      st.innerHTML='<p><b>Your email app should open with this message ready to send to info@bluenexusconsulting.com.</b> If it does not, copy the text below and email it to that address.</p><pre></pre><button type="button" class="btn dark">Copy message</button>';
+      st.querySelector('pre').textContent='Subject: '+subject+'\n\n'+body;
+      st.querySelector('button').addEventListener('click',ev=>{navigator.clipboard.writeText('Subject: '+subject+'\n\n'+body).then(()=>{ev.target.textContent='Copied'}).catch(()=>{ev.target.textContent='Select the text above to copy'})});
+      try{window.location.href=url}catch(err){}
+    });
+  });
+}
+</script>
+</body>
+</html>
