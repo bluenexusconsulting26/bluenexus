@@ -69,7 +69,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <a class="brand" href="#home"><img src="img/logo.png" alt="Blue Nexus Consulting" width="640" height="208"></a>
 <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
 <nav id="nav" aria-label="Main">
-<a href="#home">Home</a><a href="#about">About</a><a href="#consultation">Consultation</a><a href="#training">Training</a><a href="#journal">Journal</a><a href="#insights">Insights</a><a href="#contact" class="cta">Contact us</a>
+<a href="#home">Home</a><a href="#about">About</a><a href="#consultation">Consultation</a><a href="#training">Training</a><a href="#journal">Journal</a><a href="#publications">Publications</a><a href="#insights">Insights</a><a href="#contact" class="cta">Contact us</a>
 </nav>
 </div>
 </header>
@@ -125,7 +125,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <div class="row"><h3>Water Governance &amp; Regulatory Advisory</h3><p>Water law, regulatory analysis, institutional governance and policy development for water resources and water services.</p><a class="more" href="#water">Read more</a></div>
 <div class="row"><h3>Training &amp; Capacity Development</h3><p>Short courses, workshops and in-house programmes on ESG reporting, water law and regulation, and environmental law and policy, tailored to an organisation’s regulatory setting.</p><a class="more" href="#training">Read more</a></div>
 <div class="row"><h3>Research &amp; Policy Analysis</h3><p>Technical reports, policy studies, impact assessments, comparative regulatory studies and literature reviews.</p><a class="more" href="#consultation">Read more</a></div>
-<div class="row"><h3>Publications &amp; Knowledge Products</h3><p>Books, training modules, academic materials and reports, and the Blue Nexus Journal of Sustainability &amp; Environmental Governance (BNJSEG).</p><a class="more" href="#journal">Read more</a></div>
+<div class="row"><h3>Publications &amp; Knowledge Products</h3><p>Books, training modules, academic materials and reports, and the Blue Nexus Journal of Sustainability &amp; Environmental Governance (BNJSEG).</p><a class="more" href="#publications">Read more</a></div>
 </div></div>
 
 <div class="band tint"><div class="wrap">
@@ -411,6 +411,45 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 </div></div>
 </section>
 
+<style>
+.shelf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,36px)}
+.item{display:flex;flex-direction:column}
+.cover{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:4px;display:block;background:#e9eef5}
+.item h3{margin:16px 0 4px}.item p{margin:0 0 10px;color:var(--mute);font-size:16px}
+.tag{display:inline-block;font-size:14px;font-weight:600;color:var(--mute);margin-top:auto}
+.tag.on{color:#3f7a1d}
+@media(max-width:900px){.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.shelf{grid-template-columns:1fr}.cover{max-width:220px}}
+</style>
+<section class="page" data-page="publications" data-title="Publications" hidden>
+<div class="ph"><div class="wrap"><h1>Publications</h1><p>Books, e-books, practical guides and the BNJSEG journal on sustainability, water governance and environmental law.</p></div></div>
+<div class="band"><div class="wrap">
+<h2>Titles</h2>
+<div class="shelf">
+<div class="item"><img class="cover" src="img/pub-books.webp" alt="Illustrative cover: Blue Nexus Books, forthcoming" width="600" height="800" loading="lazy"><h3>Books</h3><p>Printed titles on ESG, water governance and environmental law, posted within Malaysia.</p><span class="tag">Coming soon</span></div>
+<div class="item"><img class="cover" src="img/pub-ebook.webp" alt="Illustrative cover: Blue Nexus E-books on a tablet, forthcoming" width="600" height="800" loading="lazy"><h3>E-books</h3><p>Digital editions to download and read on any device, delivered by email straight after purchase.</p><span class="tag">Coming soon</span></div>
+<div class="item"><img class="cover" src="img/pub-reports.webp" alt="Illustrative cover: a Blue Nexus policy brief" width="600" height="800" loading="lazy"><h3>Reports and guides</h3><p>Practical guides and policy briefs for organisations, regulators and practitioners.</p><span class="tag">Coming soon</span></div>
+<div class="item"><img class="cover" src="img/pub-journal.webp" alt="Cover of BNJSEG, Volume 1, Issue 1" width="600" height="800" loading="lazy"><h3>BNJSEG journal</h3><p>Peer-reviewed and open access, free to read. Submissions are open for Volume 1.</p><a class="more" href="#journal" style="align-self:flex-start;margin-top:auto">Journal details</a></div>
+<!-- TEMPLATE FOR A TITLE ON SALE: copy one .item above and replace its last line with:
+<p><b>RM 00.00</b> · E-book (PDF)</p><a class="btn dark" href="CHECKOUT-LINK-FROM-PAYHIP-STRIPE-OR-TOYYIBPAY" style="align-self:flex-start">Buy now</a>
+-->
+</div>
+</div></div>
+<div class="band tint"><div class="wrap two">
+<div><h2>Be notified of new titles</h2><p>Leave your email and we will let you know when a new book, e-book or guide is available.</p>
+<form class="form" id="pubForm" data-subject="Publications: notify me">
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+
+<div class="pair"><label for="pb-name">Name<input id="pb-name" name="Name" required autocomplete="name"></label>
+<label for="pb-email">Email<input id="pb-email" name="Email" type="email" required autocomplete="email"></label></div>
+<label for="pb-int">Interested in<select id="pb-int" name="Interested in"><option>All publications</option><option>Books</option><option>E-books</option><option>Reports and guides</option></select></label>
+<div><button class="btn dark" type="submit">Notify me</button></div>
+<div class="status" hidden></div>
+</form></div>
+<div><h2>Orders</h2><p>When titles are released, payment will be taken through a secure third-party checkout. E-books will be delivered by email; printed books will be posted within Malaysia.</p><p>Bulk and institutional orders: <a href="mailto:info@bluenexusconsulting.com">info@bluenexusconsulting.com</a>.</p></div>
+</div></div>
+</section>
+
 <section class="page" data-page="insights" data-title="Insights" hidden>
 <div class="ph"><div class="wrap"><h1>Insights</h1><p>Analysis of ESG, water governance, environmental law and regulatory reform, published on Blue Nexus Insights.</p></div></div>
 <div class="band"><div class="wrap two">
@@ -472,7 +511,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <div class="wrap">
 <div><b>Blue Nexus Consulting</b><p>Registration No. 202603160104 (003861792-X)</p><p>Sungai Petani, Kedah, Malaysia</p><p>© 2026 Blue Nexus Consulting. All rights reserved.</p></div>
 <div><b>Contact</b><p><a href="mailto:info@bluenexusconsulting.com">info@bluenexusconsulting.com</a></p><p><a href="tel:+601128185567">+60 11-2818 5567</a></p><p>Monday to Friday, 9.00 am – 5.00 pm</p></div>
-<nav aria-label="Footer"><b>Pages</b><a href="#about">About</a><a href="#consultation">Consultation</a><a href="#training">Training</a><a href="#journal">BNJSEG journal</a><a href="https://insights.bluenexusconsulting.com/">Blue Nexus Insights</a></nav>
+<nav aria-label="Footer"><b>Pages</b><a href="#about">About</a><a href="#consultation">Consultation</a><a href="#training">Training</a><a href="#journal">BNJSEG journal</a><a href="#publications">Publications</a><a href="https://insights.bluenexusconsulting.com/">Blue Nexus Insights</a></nav>
 </div>
 </footer>
 
